@@ -1,5 +1,8 @@
 # template-web-next
 
+[![CI](https://github.com/alliecatowo/template-web-next/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/template-web-next/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Next.js app template with CI, e2e tests and docs.
 
 ## Install
