@@ -3,3 +3,7 @@ allowBuilds:
   lefthook: true
   sharp: true
   unrs-resolver: true
+
+# Force patched transitive versions (Dependabot alerts).
+overrides:
+  'vite@>=8.0.0 <8.3.7': ^8.3.7
