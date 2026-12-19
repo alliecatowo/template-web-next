@@ -4,6 +4,7 @@ allowBuilds:
   sharp: true
   unrs-resolver: true
 
-# Force patched transitive versions (Dependabot alerts).
+# Force patched transitive versions (Dependabot alerts). Drop each entry once
+# the parent package depends on a patched release itself.
 overrides:
-  'vite@>=8.0.0 <8.3.7': ^8.3.7
+  "vite@>=8.0.0 <8.3.7": ^8.3.7
